@@ -5,13 +5,13 @@ if(isset($_POST['submit'])){
   date_default_timezone_set('Africa/Nairobi');
 
   # access token
-  $consumerKey = 'Keypt7N48B9aSa7P05c3XEY9tTrMO3nw'; //Fill with your app Consumer Key
-  $consumerSecret = 'SQhtNXAk1U2ni28V'; // Fill with your app Secret
+  $consumerKey = 'WaxTxDwd7CCtz7ikh4DPTe2LWYg3xGmA7htjeUnoIDwW04kR'; //Fill with your app Consumer Key
+  $consumerSecret = '7i7jviEPjRjKEtlgTHkRGfUAVadmiP0RGGydR6ut6ryXSlhWTlSFtEZ07BWAy243'; // Fill with your app Secret
 
   # define the variales
   # provide the following details, this part is found on your test credentials on the developer account
-  $BusinessShortCode = '174379';
-  $Passkey = 'bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919';  
+  $BusinessShortCode = '1505672';
+  $Passkey = 'WaxTxDwd7CCtz7ikh4DPTe2LWYg3xGmA7htjeUnoIDwW04kR';  
   
   /*
     This are your info, for
