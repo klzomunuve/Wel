@@ -52,7 +52,10 @@ if(isset($_POST['submit'])){
   $result = curl_exec($curl);
   $status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
   $result = json_decode($result);
-  $access_token = $result->access_token;  
+  $access_token = $result->access_token; 
+  $access_token = $tokenData->access_token;
+  error_log("OAuth HTTP Status: " . $status);
+error_log("Token received: " . (!empty($access_token) ? "YES" : "NO"));
   curl_close($curl);
 
   # header for stk push
